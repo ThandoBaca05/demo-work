@@ -1,0 +1,820 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <!-- ========================================
+         SR Technologies – Solid Resolvers
+         One-Page Modern Website Revamp
+         ======================================== -->
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+
+    <!-- SEO Meta Tags -->
+    <title>SR Technologies | VoIP, Network Infrastructure & Cyber Security Solutions</title>
+    <meta name="description" content="SR Technologies (Solid Resolvers) delivers expert VoIP services, network infrastructure, CRM solutions, and cyber security for small to medium businesses in South Africa.">
+    <meta name="keywords" content="VoIP, network infrastructure, cyber security, CRM, Cloud PBX, IT solutions, South Africa, SME, business communications">
+    <meta name="author" content="SR Technologies">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://solidrtech.co.za/">
+
+    <!-- Open Graph / Social Media -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://solidrtech.co.za/">
+    <meta property="og:title" content="SR Technologies | VoIP, Network Infrastructure & Cyber Security">
+    <meta property="og:description" content="Reliable network infrastructure, VoIP services, and robust cyber security solutions to support your growth.">
+    <meta property="og:image" content="https://solidrtech.co.za/og-image.png">
+    <meta property="og:locale" content="en_ZA">
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="SR Technologies | Solid Resolvers">
+    <meta name="twitter:description" content="Expert IT solutions including VoIP, network infrastructure, and cyber security for SMEs.">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230a2a1f'/%3E%3Ctext x='50%25' y='55%25' dominant-baseline='middle' text-anchor='middle' fill='%2300e676' font-family='Arial' font-weight='bold' font-size='18'%3ESR%3C/text%3E%3C/svg%3E">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Main Stylesheet -->
+    <link rel="stylesheet" href="styles.css">
+
+    <!-- Structured Data / JSON-LD -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Organization",
+        "name": "SR Technologies",
+        "alternateName": "Solid Resolvers Technologies",
+        "url": "https://solidrtech.co.za",
+        "email": "info@solidrtech.co.za",
+        "telephone": "+27212345678",
+        "description": "Expert IT solutions including VoIP, network infrastructure, CRM, and cyber security for small to medium businesses.",
+        "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "Cape Town",
+            "addressCountry": "ZA"
+        },
+        "openingHours": "Mo-Fr 08:00-17:00",
+        "sameAs": [],
+        "serviceArea": {
+            "@type": "Country",
+            "name": "South Africa"
+        },
+        "hasOfferCatalog": {
+            "@type": "OfferCatalog",
+            "name": "IT Services",
+            "itemListElement": [
+                { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "VoIP Services" }},
+                { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Network Infrastructure" }},
+                { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Cyber Security" }},
+                { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "CRM Solutions" }},
+                { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Cloud PBX" }}
+            ]
+        }
+    }
+    </script>
+</head>
+<body>
+
+    <!-- ========================
+         NAVIGATION BAR
+         ======================== -->
+    <header class="navbar" id="navbar" role="banner">
+        <div class="container navbar__inner">
+            <!-- Logo -->
+            <a href="#hero" class="navbar__logo" aria-label="SR Technologies Home">
+                <svg class="navbar__logo-icon" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                    <rect width="48" height="48" rx="10" fill="url(#logoGrad)"/>
+                    <defs>
+                        <linearGradient id="logoGrad" x1="0" y1="0" x2="48" y2="48">
+                            <stop offset="0%" stop-color="#00e676"/>
+                            <stop offset="100%" stop-color="#00a152"/>
+                        </linearGradient>
+                    </defs>
+                    <text x="50%" y="54%" dominant-baseline="middle" text-anchor="middle" fill="#0a1f15" font-family="Space Grotesk, sans-serif" font-weight="700" font-size="16">SR</text>
+                </svg>
+                <div class="navbar__brand">
+                    <span class="navbar__brand-name">SR Technologies</span>
+                    <span class="navbar__brand-tagline">Solid Resolvers</span>
+                </div>
+            </a>
+
+            <!-- Desktop Navigation Links -->
+            <nav class="navbar__nav" id="navMenu" role="navigation" aria-label="Main navigation">
+                <ul class="navbar__list">
+                    <li><a href="#hero" class="navbar__link active" data-section="hero">Home</a></li>
+                    <li><a href="#about" class="navbar__link" data-section="about">About</a></li>
+                    <li><a href="#services" class="navbar__link" data-section="services">Services</a></li>
+                    <li><a href="#features" class="navbar__link" data-section="features">Features</a></li>
+                    <li><a href="#porting" class="navbar__link" data-section="porting">Porting</a></li>
+                    <li><a href="#contact" class="navbar__link" data-section="contact">Contact</a></li>
+                </ul>
+            </nav>
+
+            <!-- CTA Button -->
+            <a href="mailto:info@solidrtech.co.za?subject=Enquiring%20about%20...&body=Good%20day%20SR%20Tech%20team%2C%0A%0APlease%20contact%20me%20with%20relation%20to%20the%20below%3A%0A%0AName%3A%0ACompany%3A%0AService%20Request%3A%0A%0A" class="btn btn--primary navbar__cta" id="navCta">
+                Get in Touch
+            </a>
+
+            <!-- Mobile Menu Toggle -->
+            <button class="navbar__toggle" id="navToggle" aria-label="Toggle navigation menu" aria-expanded="false">
+                <span class="navbar__toggle-bar"></span>
+                <span class="navbar__toggle-bar"></span>
+                <span class="navbar__toggle-bar"></span>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <!-- ========================
+             HERO SECTION
+             ======================== -->
+        <section class="hero" id="hero" aria-labelledby="heroHeading">
+            <!-- Animated Background -->
+            <div class="hero__bg" aria-hidden="true">
+                <div class="hero__particles" id="heroParticles"></div>
+                <div class="hero__grid-overlay"></div>
+            </div>
+
+            <div class="container hero__content">
+                <div class="hero__text">
+                    <span class="hero__badge" aria-hidden="true">
+                        <span class="hero__badge-dot"></span>
+                        VoIP Provider for SMEs
+                    </span>
+                    <h1 id="heroHeading" class="hero__heading">
+                        Empowering Your Business with
+                        <span class="hero__heading-highlight">Next-Gen IT Solutions</span>
+                    </h1>
+                    <p class="hero__subheading">
+                        Reliable network infrastructure, VoIP services, and robust cyber security solutions — tailored for small to medium businesses ready to grow.
+                    </p>
+                    <div class="hero__actions">
+                        <a href="#services" class="btn btn--primary btn--large" id="heroExploreBtn">
+                            Explore Our Services
+                            <svg class="btn__icon" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M10.293 3.293a1 1 0 011.414 0l6 6a1 1 0 010 1.414l-6 6a1 1 0 01-1.414-1.414L14.586 11H3a1 1 0 110-2h11.586l-4.293-4.293a1 1 0 010-1.414z" clip-rule="evenodd"/></svg>
+                        </a>
+                        <a href="#contact" class="btn btn--outline btn--large" id="heroContactBtn">
+                            Contact Us
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Hero Visual Element -->
+                <div class="hero__visual" aria-hidden="true">
+                    <div class="hero__orb hero__orb--1"></div>
+                    <div class="hero__orb hero__orb--2"></div>
+                    <div class="hero__orb hero__orb--3"></div>
+                    <div class="hero__floating-card hero__floating-card--1">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+                        <span>VoIP</span>
+                    </div>
+                    <div class="hero__floating-card hero__floating-card--2">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                        <span>Security</span>
+                    </div>
+                    <div class="hero__floating-card hero__floating-card--3">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="8" rx="2"/><rect x="2" y="14" width="20" height="8" rx="2"/><circle cx="6" cy="6" r="1"/><circle cx="6" cy="18" r="1"/></svg>
+                        <span>Network</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Scroll Indicator -->
+            <a href="#about" class="hero__scroll" aria-label="Scroll to about section">
+                <div class="hero__scroll-mouse">
+                    <div class="hero__scroll-wheel"></div>
+                </div>
+            </a>
+        </section>
+
+        <!-- ========================
+             STATS BAR
+             ======================== -->
+        <section class="stats" aria-label="Company statistics">
+            <div class="container stats__inner">
+                <div class="stats__item" data-count="24">
+                    <span class="stats__number" id="stat1">0</span>
+                    <span class="stats__unit">/7</span>
+                    <span class="stats__label">Support Available</span>
+                </div>
+                <div class="stats__divider" aria-hidden="true"></div>
+                <div class="stats__item" data-count="99">
+                    <span class="stats__number" id="stat2">0</span>
+                    <span class="stats__unit">%</span>
+                    <span class="stats__label">Uptime Guarantee</span>
+                </div>
+                <div class="stats__divider" aria-hidden="true"></div>
+                <div class="stats__item" data-count="24">
+                    <span class="stats__number" id="stat3">0</span>
+                    <span class="stats__unit">hrs</span>
+                    <span class="stats__label">Quick Setup</span>
+                </div>
+                <div class="stats__divider" aria-hidden="true"></div>
+                <div class="stats__item" data-count="100">
+                    <span class="stats__number" id="stat4">0</span>
+                    <span class="stats__unit">+</span>
+                    <span class="stats__label">Clients Served</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========================
+             ABOUT SECTION
+             ======================== -->
+        <section class="about" id="about" aria-labelledby="aboutHeading">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-header__label">Who We Are</span>
+                    <h2 id="aboutHeading" class="section-header__title">About <span class="text-gradient">SR Technologies</span></h2>
+                    <p class="section-header__subtitle">Your trusted IT partner since day one</p>
+                </div>
+
+                <div class="about__grid">
+                    <div class="about__content">
+                        <div class="about__mission">
+                            <div class="about__icon-wrap">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4M12 8h.01"/></svg>
+                            </div>
+                            <div>
+                                <h3 class="about__content-title">Our Mission</h3>
+                                <p class="about__text">
+                                    At Solid Resolvers Technologies, our mission is to provide top-notch IT solutions that empower businesses to thrive. We focus on delivering reliable network infrastructure, VoIP services, and robust cyber security measures tailored to meet the unique needs of our clients.
+                                </p>
+                            </div>
+                        </div>
+                        <div class="about__mission">
+                            <div class="about__icon-wrap">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+                            </div>
+                            <div>
+                                <h3 class="about__content-title">Why Choose Us?</h3>
+                                <p class="about__text">
+                                    We combine deep technical expertise with a client-first approach. From initial consultation to ongoing maintenance, we ensure your IT infrastructure runs smoothly, securely, and efficiently — so you can focus on growing your business.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="about__visual">
+                        <div class="about__card-stack">
+                            <div class="about__card about__card--1">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+                                <span>Certified Experts</span>
+                            </div>
+                            <div class="about__card about__card--2">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
+                                <span>Fast Deployment</span>
+                            </div>
+                            <div class="about__card about__card--3">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+                                <span>Dedicated Support</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========================
+             SERVICES SECTION
+             ======================== -->
+        <section class="services" id="services" aria-labelledby="servicesHeading">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-header__label">What We Offer</span>
+                    <h2 id="servicesHeading" class="section-header__title">Innovative IT Solutions <span class="text-gradient">for Your Business</span></h2>
+                    <p class="section-header__subtitle">End-to-end technology services designed to scale with you</p>
+                </div>
+
+                <div class="services__grid">
+                    <!-- Service 1: VoIP -->
+                    <article class="service-card" id="serviceVoip">
+                        <div class="service-card__icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/>
+                            </svg>
+                        </div>
+                        <div class="service-card__number" aria-hidden="true">01</div>
+                        <h3 class="service-card__title">VoIP Services</h3>
+                        <p class="service-card__text">
+                            We deliver end-to-end VoIP services that modernize business communications while ensuring robust cyber security. Our offerings include system design, deployment, integration, and ongoing support for high-quality voice, flexibility, and seamless collaboration.
+                        </p>
+                        <a href="#features" class="service-card__link" aria-label="Learn more about VoIP Services">
+                            Learn More
+                            <svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M10.293 3.293a1 1 0 011.414 0l6 6a1 1 0 010 1.414l-6 6a1 1 0 01-1.414-1.414L14.586 11H3a1 1 0 110-2h11.586l-4.293-4.293a1 1 0 010-1.414z" clip-rule="evenodd"/></svg>
+                        </a>
+                    </article>
+
+                    <!-- Service 2: Network Infrastructure -->
+                    <article class="service-card" id="serviceNetwork">
+                        <div class="service-card__icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <rect x="2" y="2" width="20" height="8" rx="2"/>
+                                <rect x="2" y="14" width="20" height="8" rx="2"/>
+                                <circle cx="6" cy="6" r="1"/><circle cx="6" cy="18" r="1"/>
+                            </svg>
+                        </div>
+                        <div class="service-card__number" aria-hidden="true">02</div>
+                        <h3 class="service-card__title">Network Infrastructure</h3>
+                        <p class="service-card__text">
+                            We provide end-to-end network infrastructure solutions, including design, implementation, and cyber security, alongside VoIP services and ongoing support to ensure reliable, scalable, and secure connectivity.
+                        </p>
+                        <a href="#contact" class="service-card__link" aria-label="Learn more about Network Infrastructure">
+                            Learn More
+                            <svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M10.293 3.293a1 1 0 011.414 0l6 6a1 1 0 010 1.414l-6 6a1 1 0 01-1.414-1.414L14.586 11H3a1 1 0 110-2h11.586l-4.293-4.293a1 1 0 010-1.414z" clip-rule="evenodd"/></svg>
+                        </a>
+                    </article>
+
+                    <!-- Service 3: CRM Services -->
+                    <article class="service-card" id="serviceCrm">
+                        <div class="service-card__icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/>
+                                <circle cx="9" cy="7" r="4"/>
+                                <path d="M23 21v-2a4 4 0 0 0-3-3.87"/>
+                                <path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+                            </svg>
+                        </div>
+                        <div class="service-card__number" aria-hidden="true">03</div>
+                        <h3 class="service-card__title">CRM Solutions</h3>
+                        <p class="service-card__text">
+                            SR provides CRM solutions that help businesses manage customer interactions, improve sales performance, and strengthen customer relationships — all while ensuring robust cyber security and optimizing network infrastructure.
+                        </p>
+                        <a href="#contact" class="service-card__link" aria-label="Learn more about CRM Solutions">
+                            Learn More
+                            <svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M10.293 3.293a1 1 0 011.414 0l6 6a1 1 0 010 1.414l-6 6a1 1 0 01-1.414-1.414L14.586 11H3a1 1 0 110-2h11.586l-4.293-4.293a1 1 0 010-1.414z" clip-rule="evenodd"/></svg>
+                        </a>
+                    </article>
+
+                    <!-- Service 4: Network Security -->
+                    <article class="service-card" id="serviceSecurity">
+                        <div class="service-card__icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
+                            </svg>
+                        </div>
+                        <div class="service-card__number" aria-hidden="true">04</div>
+                        <h3 class="service-card__title">Network Security</h3>
+                        <p class="service-card__text">
+                            We deliver comprehensive cyber security solutions designed to safeguard critical network infrastructure and ensure secure, uninterrupted operations. Our services encompass assessment, design, implementation, and ongoing security management.
+                        </p>
+                        <a href="#contact" class="service-card__link" aria-label="Learn more about Network Security">
+                            Learn More
+                            <svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M10.293 3.293a1 1 0 011.414 0l6 6a1 1 0 010 1.414l-6 6a1 1 0 01-1.414-1.414L14.586 11H3a1 1 0 110-2h11.586l-4.293-4.293a1 1 0 010-1.414z" clip-rule="evenodd"/></svg>
+                        </a>
+                    </article>
+
+                    <!-- Service 5: Cyber Security -->
+                    <article class="service-card" id="serviceCyber">
+                        <div class="service-card__icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <rect x="3" y="11" width="18" height="11" rx="2"/>
+                                <path d="M7 11V7a5 5 0 0110 0v4"/>
+                                <circle cx="12" cy="16" r="1"/>
+                            </svg>
+                        </div>
+                        <div class="service-card__number" aria-hidden="true">05</div>
+                        <h3 class="service-card__title">Cyber Security</h3>
+                        <p class="service-card__text">
+                            We protect businesses from cyber threats in an increasingly connected world by enhancing their cyber security measures and securing their network infrastructure, including VoIP services and all digital assets.
+                        </p>
+                        <a href="#contact" class="service-card__link" aria-label="Learn more about Cyber Security">
+                            Learn More
+                            <svg viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M10.293 3.293a1 1 0 011.414 0l6 6a1 1 0 010 1.414l-6 6a1 1 0 01-1.414-1.414L14.586 11H3a1 1 0 110-2h11.586l-4.293-4.293a1 1 0 010-1.414z" clip-rule="evenodd"/></svg>
+                        </a>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========================
+             CLOUD PBX FEATURES SECTION
+             ======================== -->
+        <section class="features" id="features" aria-labelledby="featuresHeading">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-header__label">Cloud PBX</span>
+                    <h2 id="featuresHeading" class="section-header__title">Key <span class="text-gradient">Cloud PBX Features</span></h2>
+                    <p class="section-header__subtitle">Enterprise-grade phone system without the enterprise price tag</p>
+                </div>
+
+                <!-- Features Grid -->
+                <div class="features__grid">
+                    <div class="feature-card" id="featureCallCenter">
+                        <div class="feature-card__icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M18 18.72a9.094 9.094 0 003.741-.479 3 3 0 00-4.682-2.72m.94 3.198l.001.031c0 .225-.012.447-.037.666A11.944 11.944 0 0112 21c-2.17 0-4.207-.576-5.963-1.584A6.062 6.062 0 016 18.719m12 0a5.971 5.971 0 00-.941-3.197m0 0A5.995 5.995 0 0012 12.75a5.995 5.995 0 00-5.058 2.772m0 0a3 3 0 00-4.681 2.72 8.986 8.986 0 003.74.477m.94-3.197a5.971 5.971 0 00-.94 3.197M15 6.75a3 3 0 11-6 0 3 3 0 016 0zm6 3a2.25 2.25 0 11-4.5 0 2.25 2.25 0 014.5 0zm-13.5 0a2.25 2.25 0 11-4.5 0 2.25 2.25 0 014.5 0z"/></svg>
+                        </div>
+                        <h3 class="feature-card__title">Call Center / Queue Handling</h3>
+                        <p class="feature-card__text">Effective queue strategies including periodic announcements, round robin, least-calls routing, and ring-all features with call quality analytics.</p>
+                    </div>
+
+                    <div class="feature-card" id="featureIVR">
+                        <div class="feature-card__icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3.75 6.75h16.5M3.75 12h16.5m-16.5 5.25H12"/></svg>
+                        </div>
+                        <h3 class="feature-card__title">Auto Attendant (IVR)</h3>
+                        <p class="feature-card__text">Multi-level IVR menu management with separate configurations for different inbound DIDs, day/night scheduling, and custom professional recordings.</p>
+                    </div>
+
+                    <div class="feature-card" id="featureCallBarring">
+                        <div class="feature-card__icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M18.364 18.364A9 9 0 005.636 5.636m12.728 12.728A9 9 0 015.636 5.636m12.728 12.728L5.636 5.636"/></svg>
+                        </div>
+                        <h3 class="feature-card__title">Call Barring</h3>
+                        <p class="feature-card__text">Advanced call barring capabilities allowing administrators to restrict certain outgoing or incoming calls based on predefined rules to control costs and enhance security.</p>
+                    </div>
+
+                    <div class="feature-card" id="featureCallRecording">
+                        <div class="feature-card__icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="3"/></svg>
+                        </div>
+                        <h3 class="feature-card__title">Call Recording</h3>
+                        <p class="feature-card__text">Automatically or manually capture calls for quality assurance, training, and compliance purposes with comprehensive call quality analytics.</p>
+                    </div>
+
+                    <div class="feature-card" id="featureReporting">
+                        <div class="feature-card__icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 3v18h18"/><path d="M18.7 8l-5.1 5.2-2.8-2.7L7 14.3"/></svg>
+                        </div>
+                        <h3 class="feature-card__title">Reporting & Analytics</h3>
+                        <p class="feature-card__text">Detailed insights into call activity, durations, and patterns to monitor performance, optimize operations, and make data-driven decisions.</p>
+                    </div>
+
+                    <div class="feature-card" id="featureVoicemail">
+                        <div class="feature-card__icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="5.5" cy="11.5" r="4.5"/><circle cx="18.5" cy="11.5" r="4.5"/><path d="M5.5 16h13"/></svg>
+                        </div>
+                        <h3 class="feature-card__title">Voicemail</h3>
+                        <p class="feature-card__text">Enable callers to leave messages when a user is unavailable, ensuring that no important communication is missed across your entire organization.</p>
+                    </div>
+                </div>
+
+                <!-- Benefits -->
+                <div class="features__benefits">
+                    <h3 class="features__benefits-title">Benefits of Our Cloud PBX</h3>
+                    <div class="features__benefits-grid">
+                        <div class="benefit-card" id="benefitCost">
+                            <div class="benefit-card__icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2v20M17 5H9.5a3.5 3.5 0 000 7h5a3.5 3.5 0 010 7H6"/></svg>
+                            </div>
+                            <h4 class="benefit-card__title">Cost Efficiency</h4>
+                            <ul class="benefit-card__list">
+                                <li>Lower upfront costs — no expensive on-site hardware</li>
+                                <li>Reduced maintenance — we handle updates and upgrades</li>
+                                <li>Scalable pricing — pay for what you need</li>
+                            </ul>
+                        </div>
+
+                        <div class="benefit-card" id="benefitFlexibility">
+                            <div class="benefit-card__icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 14h6v6H4zM14 4h6v6h-6z"/><path d="M7 4v6M17 14v6M4 7h6M14 17h6"/></svg>
+                            </div>
+                            <h4 class="benefit-card__title">Flexibility & Scalability</h4>
+                            <ul class="benefit-card__list">
+                                <li>Remote work friendly — connect from anywhere</li>
+                                <li>Quick deployment — set up new lines fast</li>
+                                <li>Supports hybrid and remote work environments</li>
+                            </ul>
+                        </div>
+
+                        <div class="benefit-card" id="benefitReliability">
+                            <div class="benefit-card__icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                            </div>
+                            <h4 class="benefit-card__title">Reliability & Business Continuity</h4>
+                            <ul class="benefit-card__list">
+                                <li>Built-in redundancy — reduced downtime</li>
+                                <li>Disaster recovery — calls rerouted automatically</li>
+                                <li>Enterprise-grade infrastructure backing</li>
+                            </ul>
+                        </div>
+
+                        <div class="benefit-card" id="benefitMobility">
+                            <div class="benefit-card__icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="5" y="2" width="14" height="20" rx="2"/><line x1="12" y1="18" x2="12.01" y2="18"/></svg>
+                            </div>
+                            <h4 class="benefit-card__title">Mobility & Unified Comms</h4>
+                            <ul class="benefit-card__list">
+                                <li>Same number across desk, mobile, and computer</li>
+                                <li>Perfect for multi-location businesses</li>
+                                <li>Seamless communication across all devices</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========================
+             PORTING SECTION
+             ======================== -->
+        <section class="porting" id="porting" aria-labelledby="portingHeading">
+            <div class="container">
+                <div class="porting__inner">
+                    <div class="porting__content">
+                        <div class="section-header section-header--left">
+                            <span class="section-header__label">Number Porting</span>
+                            <h2 id="portingHeading" class="section-header__title">Porting Was <span class="text-gradient">Never This Easy</span></h2>
+                            <p class="section-header__subtitle">Transfer your existing phone number to SR Technologies without missing a beat</p>
+                        </div>
+
+                        <h3 class="porting__sub-title">What Is Number Porting?</h3>
+                        <p class="porting__text">
+                            Number porting is the process of transferring your existing phone number from one service provider to another.
+                            It lets you switch landline/VoIP carriers without changing your phone number.
+                        </p>
+
+                        <h3 class="porting__sub-title">How It Works</h3>
+                        <div class="porting__steps">
+                            <div class="porting__step">
+                                <div class="porting__step-number">1</div>
+                                <div class="porting__step-content">
+                                    <h4>Become Our Customer</h4>
+                                    <p>Sign up with SR Technologies and let us know you want to port your number.</p>
+                                </div>
+                            </div>
+                            <div class="porting__step">
+                                <div class="porting__step-number">2</div>
+                                <div class="porting__step-content">
+                                    <h4>Provide Account Details</h4>
+                                    <p>Share your current account information and the numbers you wish to port.</p>
+                                </div>
+                            </div>
+                            <div class="porting__step">
+                                <div class="porting__step-number">3</div>
+                                <div class="porting__step-content">
+                                    <h4>We Handle the Request</h4>
+                                    <p>We request the number transfer from your old provider on your behalf.</p>
+                                </div>
+                            </div>
+                            <div class="porting__step">
+                                <div class="porting__step-number">4</div>
+                                <div class="porting__step-content">
+                                    <h4>Number Transferred</h4>
+                                    <p>Once approved, the number is transferred seamlessly to your new SR Technologies account.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="porting__requirements">
+                        <div class="porting__req-card">
+                            <div class="porting__req-header">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z"/></svg>
+                                <h3>Requirements for Porting</h3>
+                            </div>
+                            <ul class="porting__req-list">
+                                <li>
+                                    <span class="porting__req-num">1</span>
+                                    <div>
+                                        <strong>Signed Letter</strong>
+                                        <p>A signed letter addressed to your current service provider stating: "Please port the number(s) listed below." Must be on company letterhead if registered under a business.</p>
+                                    </div>
+                                </li>
+                                <li>
+                                    <span class="porting__req-num">2</span>
+                                    <div>
+                                        <strong>Copy of ID</strong>
+                                        <p>A copy of the account holder's identity document.</p>
+                                    </div>
+                                </li>
+                                <li>
+                                    <span class="porting__req-num">3</span>
+                                    <div>
+                                        <strong>Recent Invoice</strong>
+                                        <p>A copy of the account holder's most recent invoice to verify numbers and account status.</p>
+                                    </div>
+                                </li>
+                                <li>
+                                    <span class="porting__req-num">4</span>
+                                    <div>
+                                        <strong>Porting Form</strong>
+                                        <p>A completed Geographic Number Porting Request Form — provided upon request.</p>
+                                    </div>
+                                </li>
+                            </ul>
+                            <a href="mailto:info@solidrtech.co.za?subject=Number%20Porting%20Request&body=Good%20day%20SR%20Tech%20Team%2C%0A%0AI%20would%20like%20to%20port%20my%20number(s).%0A%0AName%3A%0ACompany%3A%0ANumber(s)%20to%20port%3A%0A%0A" class="btn btn--primary btn--full" id="portingCta">
+                                Start Porting Now
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ========================
+             CONTACT SECTION
+             ======================== -->
+        <section class="contact" id="contact" aria-labelledby="contactHeading">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-header__label">Get in Touch</span>
+                    <h2 id="contactHeading" class="section-header__title">Contact <span class="text-gradient">Us</span></h2>
+                    <p class="section-header__subtitle">Start your VoIP, Network Infrastructure, and more in less than 24 hours!</p>
+                </div>
+
+                <div class="contact__grid">
+                    <!-- Contact Form -->
+                    <div class="contact__form-wrap">
+                        <form class="contact__form" id="contactForm" novalidate>
+                            <h3 class="contact__form-title">Drop Us a Line!</h3>
+                            <div class="contact__form-group">
+                                <label for="contactName" class="contact__label">Full Name</label>
+                                <input type="text" id="contactName" name="name" class="contact__input" placeholder="John Doe" required autocomplete="name">
+                            </div>
+                            <div class="contact__form-group">
+                                <label for="contactEmail" class="contact__label">Email Address</label>
+                                <input type="email" id="contactEmail" name="email" class="contact__input" placeholder="john@company.co.za" required autocomplete="email">
+                            </div>
+                            <div class="contact__form-group">
+                                <label for="contactCompany" class="contact__label">Company Name</label>
+                                <input type="text" id="contactCompany" name="company" class="contact__input" placeholder="Your Company (Pty) Ltd" autocomplete="organization">
+                            </div>
+                            <div class="contact__form-group">
+                                <label for="contactService" class="contact__label">Service Interest</label>
+                                <select id="contactService" name="service" class="contact__input contact__select">
+                                    <option value="" disabled selected>Select a service</option>
+                                    <option value="voip">VoIP Services</option>
+                                    <option value="network">Network Infrastructure</option>
+                                    <option value="crm">CRM Solutions</option>
+                                    <option value="security">Network Security</option>
+                                    <option value="cyber">Cyber Security</option>
+                                    <option value="cloudpbx">Cloud PBX</option>
+                                    <option value="porting">Number Porting</option>
+                                    <option value="other">Other</option>
+                                </select>
+                            </div>
+                            <div class="contact__form-group">
+                                <label for="contactMessage" class="contact__label">Message</label>
+                                <textarea id="contactMessage" name="message" class="contact__input contact__textarea" placeholder="Tell us about your requirements..." rows="4" required></textarea>
+                            </div>
+                            <button type="submit" class="btn btn--primary btn--full" id="contactSubmitBtn">
+                                Send Message
+                                <svg class="btn__icon" viewBox="0 0 20 20" fill="currentColor"><path d="M10.894 2.553a1 1 0 00-1.788 0l-7 14a1 1 0 001.169 1.409l5-1.429A1 1 0 009 15.571V11a1 1 0 112 0v4.571a1 1 0 00.725.962l5 1.428a1 1 0 001.17-1.408l-7-14z"/></svg>
+                            </button>
+                        </form>
+                    </div>
+
+                    <!-- Contact Info -->
+                    <div class="contact__info">
+                        <div class="contact__info-card" id="contactInfoPhone">
+                            <div class="contact__info-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07 19.5 19.5 0 01-6-6 19.79 19.79 0 01-3.07-8.67A2 2 0 014.11 2h3a2 2 0 012 1.72c.127.96.361 1.903.7 2.81a2 2 0 01-.45 2.11L8.09 9.91a16 16 0 006 6l1.27-1.27a2 2 0 012.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0122 16.92z"/></svg>
+                            </div>
+                            <div>
+                                <h4>Phone</h4>
+                                <a href="tel:+27212345678">+27 21 234 5678</a>
+                            </div>
+                        </div>
+
+                        <div class="contact__info-card" id="contactInfoEmail">
+                            <div class="contact__info-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                            </div>
+                            <div>
+                                <h4>Email</h4>
+                                <a href="mailto:info@solidrtech.co.za">info@solidrtech.co.za</a>
+                            </div>
+                        </div>
+
+                        <div class="contact__info-card" id="contactInfoHours">
+                            <div class="contact__info-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+                            </div>
+                            <div>
+                                <h4>Business Hours</h4>
+                                <p>Mon – Fri: 08:00 – 17:00</p>
+                                <p class="contact__info-note">After-hours support available</p>
+                            </div>
+                        </div>
+
+                        <div class="contact__info-card" id="contactInfoLocation">
+                            <div class="contact__info-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+                            </div>
+                            <div>
+                                <h4>Location</h4>
+                                <p>Cape Town, South Africa</p>
+                            </div>
+                        </div>
+
+                        <!-- Banking Details Card -->
+                        <div class="contact__banking" id="contactBanking">
+                            <h4 class="contact__banking-title">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="1" y="4" width="22" height="16" rx="2"/><line x1="1" y1="10" x2="23" y2="10"/></svg>
+                                Banking Details
+                            </h4>
+                            <div class="contact__banking-details">
+                                <div class="contact__banking-row">
+                                    <span>Bank</span><span>FNB</span>
+                                </div>
+                                <div class="contact__banking-row">
+                                    <span>Account No.</span><span>63193194891</span>
+                                </div>
+                                <div class="contact__banking-row">
+                                    <span>Branch</span><span>Cape Town</span>
+                                </div>
+                                <div class="contact__banking-row">
+                                    <span>Branch Code</span><span>250655</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ========================
+         FOOTER
+         ======================== -->
+    <footer class="footer" id="footer" role="contentinfo">
+        <div class="container">
+            <div class="footer__top">
+                <div class="footer__brand">
+                    <a href="#hero" class="footer__logo" aria-label="SR Technologies Home">
+                        <svg class="footer__logo-icon" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                            <rect width="48" height="48" rx="10" fill="url(#footerLogoGrad)"/>
+                            <defs>
+                                <linearGradient id="footerLogoGrad" x1="0" y1="0" x2="48" y2="48">
+                                    <stop offset="0%" stop-color="#00e676"/>
+                                    <stop offset="100%" stop-color="#00a152"/>
+                                </linearGradient>
+                            </defs>
+                            <text x="50%" y="54%" dominant-baseline="middle" text-anchor="middle" fill="#0a1f15" font-family="Space Grotesk, sans-serif" font-weight="700" font-size="16">SR</text>
+                        </svg>
+                        <div>
+                            <span class="footer__brand-name">SR Technologies</span>
+                            <span class="footer__brand-tagline">Solid Resolvers</span>
+                        </div>
+                    </a>
+                    <p class="footer__desc">
+                        Empowering SMEs with reliable VoIP, network infrastructure, and cyber security solutions. Your trusted IT partner in South Africa.
+                    </p>
+                </div>
+
+                <div class="footer__links">
+                    <div class="footer__col">
+                        <h4 class="footer__col-title">Quick Links</h4>
+                        <ul>
+                            <li><a href="#hero">Home</a></li>
+                            <li><a href="#about">About</a></li>
+                            <li><a href="#services">Services</a></li>
+                            <li><a href="#features">Cloud PBX</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer__col">
+                        <h4 class="footer__col-title">Services</h4>
+                        <ul>
+                            <li><a href="#services">VoIP Services</a></li>
+                            <li><a href="#services">Network Infrastructure</a></li>
+                            <li><a href="#services">Cyber Security</a></li>
+                            <li><a href="#porting">Number Porting</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer__col">
+                        <h4 class="footer__col-title">Contact</h4>
+                        <ul>
+                            <li><a href="tel:+27212345678">+27 21 234 5678</a></li>
+                            <li><a href="mailto:info@solidrtech.co.za">info@solidrtech.co.za</a></li>
+                            <li>Cape Town, South Africa</li>
+                            <li>Mon–Fri 08:00–17:00</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer__bottom">
+                <p>&copy; 2026 SR Technologies — All Rights Reserved.</p>
+                <div class="footer__bottom-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top" id="backToTop" aria-label="Back to top" title="Back to top">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M18 15l-6-6-6 6"/></svg>
+    </button>
+
+    <!-- Cookie Banner -->
+    <div class="cookie-banner" id="cookieBanner" role="dialog" aria-label="Cookie consent">
+        <div class="cookie-banner__content">
+            <p>We use cookies to analyze website traffic and optimize your experience. By accepting, your data will be aggregated with all other user data.</p>
+            <div class="cookie-banner__actions">
+                <button class="btn btn--primary btn--small" id="cookieAccept">Accept</button>
+                <button class="btn btn--outline btn--small" id="cookieDecline">Decline</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main JavaScript -->
+    <script src="script.js" defer></script>
+</body>
+</html>
